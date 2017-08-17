@@ -1,0 +1,34 @@
+# driver_SharpLCD wiki
+
+## Documentation for Sharp LCD Booster Pack and LS013B4DN04 display particulary
+
+* [Sharp LCD BoosterPack User Guide](http://www.ti.com/lit/pdf/slau553)
+
+* [LS013B4DN04 Datasheet](http://www.mouser.com/ds/2/365/LS013B4DN04(3V_FPC)-204284.pdf)
+
+* [Sharp Memory LCD Programming](http://embeddedartists.com/sites/default/files/support/datasheet/Memory_LCD_Programming.pdf)
+
+## EFM32 Happy Geck Starter Kit - STK3400 Documentation
+
+* [STK3400 User Guide](https://www.silabs.com/documents/public/user-guides/ug255-stk3400-user-guide.pdf)
+
+* [EFM32HG322 Datasheet](https://www.silabs.com/documents/public/data-sheets/EFM32HG322.pdf)
+
+* [EFM32 Happy Gecko Reference Manual](https://www.silabs.com/documents/public/reference-manuals/EFM32HG-RM.pdf)
+
+* [Happy Gecko SDK](https://siliconlabs.github.io/Gecko_SDK_Doc/efm32hg/html/index.html)
+
+## Links to other sources and libraries
+
+* [Sharp Memory LCD for Mbed Library](https://developer.mbed.org/components/13-SHARP-Memory-LCD/)
+
+* [Sharp Memory LCD Programming Examples for MSP430G2](http://www.ti.com/lit/zip/slac435)
+
+* [Emedded Artists Sharp Memory Display - Datasheet, Sample Code and more](http://embeddedartists.com/products/displays/lcd_135_memory.php)
+
+## Connecting to the Sharp96 display
+
+## Information about VCOM
+
+
+
