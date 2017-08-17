@@ -26,9 +26,16 @@
 
 * [Emedded Artists Sharp Memory Display - Datasheet, Sample Code and more](http://embeddedartists.com/products/displays/lcd_135_memory.php)
 
-## Connecting to the Sharp96 display
+* [Basic Library For Sharp Memory Display](https://github.com/astuder/MSP430-sharp-LS013B4DN02-memory-display/tree/master/energia)
+
+* [Example for Sharp Memory Display](https://github.com/astuder/MSP430-sharp-LS013B4DN02-memory-display)
+
+## Connecting to the Sharp Memory LCD BoosterPack
 
 ## Information about VCOM
 
+First please read:
 
+* [Control LCD Displays (on Russian)](http://www.mirpu.ru/lcd/36-lcdmatrix/212-polaritylcd.html)
 
+* [LCD screens don't flicker - or do they?](http://www.intersil.com/content/dam/Intersil/documents/an12/an1208.pdf)
