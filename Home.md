@@ -4,6 +4,8 @@
 
 * [Sharp LCD BoosterPack User Guide](http://www.ti.com/lit/pdf/slau553)
 
+* [Sharp LCD BoosterPack Hardware Files](http://www.ti.com/lit/zip/slac643)
+
 * [LS013B4DN04 Datasheet](http://www.mouser.com/ds/2/365/LS013B4DN04(3V_FPC)-204284.pdf)
 
 * [Sharp Memory LCD Programming](http://embeddedartists.com/sites/default/files/support/datasheet/Memory_LCD_Programming.pdf)
