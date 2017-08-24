@@ -1,6 +1,17 @@
 # driver_SharpLCD wiki
 
-## Documentation for Sharp LCD Booster Pack and LS013B4DN04 display particulary
+
+Данная вики посвящена проекту ***driver_SharpLCD***, реализующему драйвер Sharp LCD BoosterPack.
+
+## Модули, используемые в тестовом проекте:
+
+1. Sharp LCD BoosterPack (430BOOST-SHARP96)
+2. EFM32 Giant Gecko Starter Kit
+
+## Ссылки для скачивания софта:
+1. [Simplicity Studio](https://www.silabs.com/products/development-tools/software/simplicity-studio)
+
+## Documentation for Sharp LCD BoosterPack and LS013B4DN04 display particulary
 
 * [Sharp LCD BoosterPack User Guide](http://www.ti.com/lit/pdf/slau553)
 
@@ -10,7 +21,7 @@
 
 * [Sharp Memory LCD Programming](http://embeddedartists.com/sites/default/files/support/datasheet/Memory_LCD_Programming.pdf)
 
-## EFM32 Happy Geck Starter Kit - STK3400 Documentation
+## EFM32 Happy Gecko Starter Kit - STK3400 Documentation
 
 * [STK3400 User Guide](https://www.silabs.com/documents/public/user-guides/ug255-stk3400-user-guide.pdf)
 
