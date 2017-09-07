@@ -40,3 +40,25 @@ For the driver it is necessary to implement a number of functions for its operat
 
 ## 3. Initialization of driver
 
+Before you start using the driver, you need to initialize it with the structure `sharplcd_t`
+
+```C
+/* Create sctructure var for Sharp LCD */
+
+sharplcd_t sharplcd;
+
+...
+
+/* Assign functions */
+sharplcd.Write = SHARPLCD_Write;
+sharplcd.SetCS = SHARPLCD_SetCS;
+sharplcd.ClearCS = SHARPLCD_ClearCS;
+sharplcd.SetDISP = SHARPLCD_SetDISP;
+sharplcd.ClearDISP = SHARPLCD_ClearDISP;
+sharplcd.SetLSBFirst = SHARPLCD_SetLSBFirst;
+sharplcd.SetMSBFirst = SHARPLCD_SetMSBFirst;
+sharplcd.DelayMs = DelayMs;
+```
+
+Typically, the `sharplcd` variable must be in the global scope for convenience with the driver.
+
