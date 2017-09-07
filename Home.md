@@ -55,6 +55,14 @@ This wiki is dedicated to a project ***driver_SharpLCD*** - implementation of dr
 
 ## Connecting to the Sharp Memory LCD BoosterPack
 
+Format: [Function] <-> [Pin EFM32]
+
+* USART1_TX <-> PD0
+* USART1_CLK <-> PD2
+* LCDCS <-> PD3
+* VCOM <-> PD5
+* DISP <-> PD6
+
 ## Information about VCOM
 
 First please read:
