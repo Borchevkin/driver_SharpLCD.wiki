@@ -1,4 +1,4 @@
-Driver includes:
+Driver includes 3 files:
 
 * ***sharpLCD.c***
 
@@ -28,6 +28,12 @@ For the driver it is necessary to implement a number of functions for its operat
 
 * `void SHARPLCD_ClearCS(void)` - Clear CS
 
+* `void SHARPLCD_SetVCOM(void)` - Set Vcom pin
+
+* `void SHARPLCD_ClearVCOM(void)` - Clear Vcom pin
+
+* `_Bool SHARPLCD_GetVCOM(void)` - Get Vcom value
+
 * `void SHARPLCD_SetDISP(void)` - Set display ON
 
 * `void SHARPLCD_ClearDISP(void)` - Turn off display
@@ -53,12 +59,28 @@ sharplcd_t sharplcd;
 sharplcd.Write = SHARPLCD_Write;
 sharplcd.SetCS = SHARPLCD_SetCS;
 sharplcd.ClearCS = SHARPLCD_ClearCS;
+sharplcd.SetVCOM = SHARPLCD_SetVCOM;
+sharplcd.ClearVCOM = SHARPLCD_ClearVCOM;
+sharplcd.GetVCOM = SHARPLCD_GetVCOM;
 sharplcd.SetDISP = SHARPLCD_SetDISP;
 sharplcd.ClearDISP = SHARPLCD_ClearDISP;
 sharplcd.SetLSBFirst = SHARPLCD_SetLSBFirst;
 sharplcd.SetMSBFirst = SHARPLCD_SetMSBFirst;
 sharplcd.DelayMs = DelayMs;
+
+SHARPLCD_Init(&sharplcd);
 ```
 
 Typically, the `sharplcd` variable must be in the global scope for convenience with the driver.
 
+## 4. Sharp LCD - implementation of "ShowFrame"
+
+## 5. Sharp LCD - implementation of "ClearFrame"
+
+## 6. Sharp LCD - implementation of "AddLineToFrame"
+
+## 7. Sharp LCD - implementation of "AddRectangleToFrame"
+
+## 8. Sharp LCD - implementation of "AddTextToFrame"
+
+## 9. Sharp LCD - implementation of "AddArrayToFrame"
