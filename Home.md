@@ -66,8 +66,17 @@ Format: [BoosterPack Pinout] <-> [Pin EFM32]
 
 ## Information about VCOM
 
-First please read:
+VCOM is an alternating signal that prevents a DC bias from being built up within the panel. If this DC bias is allowed to accumulate, it will eventually reach the point where the state of the liquid crystals in the panel cells cannot be changed by the panel electronics and the cells will no longer change state.
+
+Memory LCDs do not generate this signal internally. It must be supplied using one of two methods: 
+
+* Software <- We using this method
+* External clock
+
+When the software clock is selected, bit V of the command bit string sets the state of VCOM. 
+This bit must toggle (by writing to the panel) at least once per second. Any command string can be used to change the state of the VCOM bit. If no update to the pixel memory is needed within a second, ‘Change VCOM’ can be used to toggle the bit state. 
+
+Also please read:
 
 * [Control LCD Displays (on Russian)](http://www.mirpu.ru/lcd/36-lcdmatrix/212-polaritylcd.html)
-
 * [LCD screens don't flicker - or do they?](http://www.intersil.com/content/dam/Intersil/documents/an12/an1208.pdf)
