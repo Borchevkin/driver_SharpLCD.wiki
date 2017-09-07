@@ -22,21 +22,21 @@ Connect BoosterPack with microcontroller using next pins:
 
 For the driver it is necessary to implement a number of functions for its operation with the following signatures (function names can be changed):
 
-* `void (*Write)(uint8_t * pData, uint16_t len)` - 
+* `void SHARPLCD_Write(uint8_t * pData, uint16_t len)` - 
 
-* `void (*SetCS)(void)` - 
+* `void SHARPLCD_SetCS(void)` - 
 
-* `void (*ClearCS)(void)` -
+* `void SHARPLCD_ClearCS(void)` -
 
-* `void (*SetDISP)(void)` -
+* `void SHARPLCD_SetDISP(void)` -
 
-* `void (*ClearDISP)(void)` -
+* `void SHARPLCD_ClearDISP(void)` -
 
-* `void (*SetLSBFirst)(void)` -
+* `void SHARPLCD_SetLSBFirst(void)` -
 
-* `void (*SetMSBFirst)(void)` -
+* `void SHARPLCD_SetMSBFirst(void)` -
 
-* `void (*DelayMs)(uint32_t delayMs)` -
+* `void DelayMs(uint32_t delayMs)` -
 
 ## 3. Initialization of driver
 
