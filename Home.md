@@ -60,7 +60,6 @@ Format: [BoosterPack Pinout] <-> [Pin EFM32]
 * SPI SIMO <-> PD0
 * SPI CLK <-> PD2
 * SPI CS <-> PD3
-* External COM Inversion <-> PD5
 * LCD Enable <-> PD6
 * +3.3V <-> 3V3
 * GND <-> GND
