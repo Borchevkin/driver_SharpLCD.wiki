@@ -131,7 +131,7 @@ To add an array to a frame, use the function `SHARPLCD_AddArrayToBuffer(&sharplc
 
 * `bitmap` - The name of the array to be included in the frame.
 
-* `width` - Columm value in two-dimensional array.
+* `width` - Column value in two-dimensional array.
 
 * `height` - Row value in two-dimensional array.
 
