@@ -73,14 +73,29 @@ SHARPLCD_Init(&sharplcd);
 
 Typically, the `sharplcd` variable must be in the global scope for convenience with the driver.
 
-## 4. Sharp LCD - implementation of "ShowFrame"
+## 4. Sharp LCD - implementation of frame cleaning
 
-## 5. Sharp LCD - implementation of "ClearFrame"
+Before you make changes to a frame and display it, you need to clear it using the function `SHARPLCD_ClearFrameBuffer(&sharplcd);`, where:
 
-## 6. Sharp LCD - implementation of "AddLineToFrame"
+* `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
 
-## 7. Sharp LCD - implementation of "AddRectangleToFrame"
+## 5. Sharp LCD - implementation of the output of the frame on the display
 
-## 8. Sharp LCD - implementation of "AddTextToFrame"
+The output of the frame to the display is done using function `SHARPLCD_ShowFrame(&sharplcd);`, where:
 
-## 9. Sharp LCD - implementation of "AddArrayToFrame"
+* `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
+
+## 6. Sharp LCD - implementation of adding a line to the frame
+
+
+
+## 7. Sharp LCD - implementation of adding a rectangle to the frame
+
+
+
+## 8. Sharp LCD - implementation of adding text to the frame
+
+
+
+## 9. Sharp LCD - implementation of adding an array to the frame
+
