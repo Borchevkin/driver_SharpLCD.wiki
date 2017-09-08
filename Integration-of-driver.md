@@ -121,7 +121,7 @@ To add text to a frame, use the function `SHARPLCD_AddTextToBuffer(&sharplcd, te
 
 * `lineNo` - line number on vertical plane.
 
-* `options` - .
+* `options` - select normal(0), inverted(1) or rewritable(5) text.
 
 ## 9. Sharp LCD - implementation of adding an array to the frame
 
@@ -129,12 +129,12 @@ To add an array to a frame, use the function `SHARPLCD_AddArrayToBuffer(&sharplc
 
 * `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
 
-* `bitmap` - .
+* `bitmap` - The name of the array to be included in the frame.
 
-* `width` - .
+* `width` - Columm value in two-dimensional array.
 
-* `height` - .
+* `height` - Row value in two-dimensional array.
 
 * `lineNo` - line number on vertical plane.
 
-* `options` - .
+* `options` - select normal(0) or inverted(1) implementation.
