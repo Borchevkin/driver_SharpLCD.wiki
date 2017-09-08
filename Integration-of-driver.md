@@ -91,11 +91,11 @@ To add a line to the frame, use the function `SHARPLCD_AddLineToBuffer(&sharplcd
 
 * `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
 
-* `x1` - .
+* `x1` - coordinate of the first point on the horizontal plane.
 
-* `x2` - .
+* `x2` - coordinate of the second point on the horizontal plane.
 
-* `y` - .
+* `y` - line number on vertical plane.
 
 ## 7. Sharp LCD - implementation of adding a rectangle to the frame
 
@@ -103,13 +103,13 @@ To add a rectangle to the frame, use the function `SHARPLCD_AddRectToBuffer(&sha
 
 * `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
 
-* `x1` - .
+* `x1` - coordinate of the first point on the horizontal plane.
 
-* `x2` - .
+* `x2` - coordinate of the second point on the horizontal plane.
 
-* `y1` - .
+* `y1` - coordinate of the first point on the vertical plane.
 
-* `y2` - .
+* `y2` - coordinate of the second point on the vertical plane.
 
 ## 8. Sharp LCD - implementation of adding text to the frame
 
@@ -117,8 +117,24 @@ To add text to a frame, use the function `SHARPLCD_AddTextToBuffer(&sharplcd, te
 
 * `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
 
+* `` - .
+
+* `` - .
+
+* `` - .
+
 ## 9. Sharp LCD - implementation of adding an array to the frame
 
 To add an array to a frame, use the function `SHARPLCD_AddArrayToBuffer(&sharplcd, bitmap, width, height, lineNo, options);`, where:
 
 * `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
+
+* `` - .
+
+* `` - .
+
+* `` - .
+
+* `` - .
+
+* `` - .
