@@ -117,9 +117,9 @@ To add text to a frame, use the function `SHARPLCD_AddTextToBuffer(&sharplcd, te
 
 * `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
 
-* `text` - .
+* `text` - the text to be processed and entered into the frame.
 
-* `lineNo` - .
+* `lineNo` - line number on vertical plane.
 
 * `options` - .
 
@@ -135,6 +135,6 @@ To add an array to a frame, use the function `SHARPLCD_AddArrayToBuffer(&sharplc
 
 * `height` - .
 
-* `lineNo` - .
+* `lineNo` - line number on vertical plane.
 
 * `options` - .
