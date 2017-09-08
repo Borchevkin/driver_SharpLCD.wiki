@@ -117,11 +117,11 @@ To add text to a frame, use the function `SHARPLCD_AddTextToBuffer(&sharplcd, te
 
 * `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
 
-* `` - .
+* `text` - .
 
-* `` - .
+* `lineNo` - .
 
-* `` - .
+* `options` - .
 
 ## 9. Sharp LCD - implementation of adding an array to the frame
 
@@ -129,12 +129,12 @@ To add an array to a frame, use the function `SHARPLCD_AddArrayToBuffer(&sharplc
 
 * `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
 
-* `` - .
+* `bitmap` - .
 
-* `` - .
+* `width` - .
 
-* `` - .
+* `height` - .
 
-* `` - .
+* `lineNo` - .
 
-* `` - .
+* `options` - .
