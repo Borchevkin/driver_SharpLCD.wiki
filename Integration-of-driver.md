@@ -87,7 +87,6 @@ To display a frame, use the function `SHARPLCD_ShowFrame(&sharplcd);`, where:
 
 ## 6. Sharp LCD - implementation of adding a line to the frame
 
-
 To add a line to the frame, use the function `SHARPLCD_AddLineToBuffer(&sharplcd, x1, x2, y);`, where:
 
 * `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
@@ -100,11 +99,26 @@ To add a line to the frame, use the function `SHARPLCD_AddLineToBuffer(&sharplcd
 
 ## 7. Sharp LCD - implementation of adding a rectangle to the frame
 
+To add a rectangle to the frame, use the function `SHARPLCD_AddRectToBuffer(&sharplcd, x1, x2, y1, y2);`, where:
 
+* `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
+
+* `x1` - .
+
+* `x2` - .
+
+* `y1` - .
+
+* `y2` - .
 
 ## 8. Sharp LCD - implementation of adding text to the frame
 
+To add text to a frame, use the function `SHARPLCD_AddTextToBuffer(&sharplcd, text, lineNo, options);`, where:
 
+* `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
 
 ## 9. Sharp LCD - implementation of adding an array to the frame
 
+To add an array to a frame, use the function `SHARPLCD_AddArrayToBuffer(&sharplcd, bitmap, width, height, lineNo, options);`, where:
+
+* `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
