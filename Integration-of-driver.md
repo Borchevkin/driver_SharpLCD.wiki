@@ -81,13 +81,22 @@ Before you make changes to a frame and display it, you need to clear it using th
 
 ## 5. Sharp LCD - implementation of the output of the frame on the display
 
-The output of the frame to the display is done using function `SHARPLCD_ShowFrame(&sharplcd);`, where:
+To display a frame, use the function `SHARPLCD_ShowFrame(&sharplcd);`, where:
 
 * `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
 
 ## 6. Sharp LCD - implementation of adding a line to the frame
 
 
+To add a line to the frame, use the function `SHARPLCD_AddLineToBuffer(&sharplcd, x1, x2, y);`, where:
+
+* `&sharplcd` - address of an initialized variable of type `sharplcd_t`.
+
+* `x1` - .
+
+* `x2` - .
+
+* `y` - .
 
 ## 7. Sharp LCD - implementation of adding a rectangle to the frame
 
